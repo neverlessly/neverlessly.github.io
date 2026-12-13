@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="dot" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.8" fill="#b9cadc"/></pattern>
+    <g id="car"><rect width="24" height="12" rx="3" fill="#617caa"/><rect x="5" y="1.3" width="13" height="9.4" rx="1" fill="#dce6fb"/><path stroke="#3c587e" stroke-width="2" d="M5 2V10m12-8v8"/></g>
+  </defs>
+  <rect width="300" height="180" fill="#eef3fb"/>
+  <rect width="300" height="180" fill="url(#dot)" opacity=".72"/>
+  <g transform="rotate(-21 150 90)">
+    <g fill="#cfdbec" stroke="#9cb4cd"><path d="M-20 17H155V47H-20Zm230 0H340V47H210ZM-20 120H155V180H-20Zm230 0H340V180H210Z"/></g>
+    <path stroke="#fff" stroke-width="2.4" stroke-dasharray="10 8" d="M-20 85H155m55 0h130M183-50V47m0 73v130"/>
+    <g fill="#94acc7" stroke="#60809f"><path d="M45 12V-26H136V12ZM230 11V-30H340V11ZM72 135H142V183H72ZM228 135H278V208H228Z"/></g>
+    <path stroke="#c8dbed" stroke-width="5" d="M-10 29H130M224 29H340M56 117H130M225 118H340"/>
+    <use href="#car" x="54" y="61"/><use href="#car" x="108" y="61"/><use href="#car" x="237" y="61"/><use href="#car" x="73" y="96"/><use href="#car" x="203" y="96"/><use href="#car" x="256" y="96"/>
+    <use href="#car" transform="translate(192 125) rotate(90)"/><use href="#car" transform="translate(178 25) rotate(90)"/>
+    <g stroke="#1261cd" stroke-width="1.5"><rect x="49" y="56" width="34" height="22"/><rect x="103" y="56" width="34" height="22"/><rect x="232" y="56" width="34" height="22"/><rect x="198" y="91" width="34" height="22"/><rect x="175" y="120" width="22" height="34"/></g>
+    <g stroke="#008979" stroke-width="1.5"><rect x="68" y="91" width="34" height="22"/><rect x="251" y="91" width="34" height="22"/><rect x="161" y="20" width="22" height="34"/></g>
+  </g>
+  <path stroke-width="2" stroke="#3c587e" d="M20 35V18H37M263 18h17v17M20 145v17H37m226 0h17v-17"/>
+</svg>

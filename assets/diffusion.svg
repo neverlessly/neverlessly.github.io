@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="dot" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.8" fill="#ebcfae"/></pattern>
+    <linearGradient id="shell" x2="0" y2="1"><stop stop-color="#f8bf88"/><stop offset=".22" stop-color="#ffebc9"/><stop offset=".7" stop-color="#f7b078"/><stop offset="1" stop-color="#df7b51"/></linearGradient>
+    <radialGradient id="core"><stop stop-color="#e87240"/><stop offset=".6" stop-color="#ffae64"/><stop offset="1" stop-color="#fff0cd"/></radialGradient>
+  </defs>
+  <rect width="300" height="180" fill="#fff8f0"/>
+  <rect width="300" height="180" fill="url(#dot)" opacity=".72"/>
+  <g transform="translate(150 89) rotate(-18)" stroke="#b65d30" stroke-width="1.05">
+    <path fill="url(#shell)" d="M-63-45H63a18 45 0 0 1 0 90H-63Z"/>
+    <path opacity=".56" d="M-45-45a18 45 0 0 1 0 90M-27-45a18 45 0 0 1 0 90M-9-45a18 45 0 0 1 0 90M9-45a18 45 0 0 1 0 90M27-45a18 45 0 0 1 0 90M45-45a18 45 0 0 1 0 90M-55-40H71M-50-32H76M-47-21H79M-45-7H81M-45 7H81M-47 21H79M-50 32H76M-55 40H71"/>
+    <ellipse cx="-63" rx="18" ry="45" fill="url(#core)"/>
+    <ellipse cx="-63" rx="14" ry="35"/><ellipse cx="-63" rx="10" ry="25"/><ellipse cx="-63" rx="6" ry="15"/>
+    <path d="M-63-45v90m-18-45h36M-76-32l26 64m0-64-26 64" opacity=".6"/>
+    <path stroke-dasharray="4 4" d="M-110 0h220"/>
+    <path d="M-12-48V-70m-4 6 4-6 4 6M25 48V70m-4-6 4 6 4-6M100-18l20-10-6-1m6 1-2 6M-96 20l-20 10 6 1m-6-1 2-6" stroke-width="1.5"/>
+  </g>
+</svg>

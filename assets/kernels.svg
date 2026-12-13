@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="dot" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.8" fill="#b8ccea"/></pattern>
+    <linearGradient id="silicon" x2=".75" y2="1"><stop stop-color="#a9d4ff"/><stop offset="1" stop-color="#5180ed"/></linearGradient>
+    <linearGradient id="board"><stop stop-color="#dbeaff"/><stop offset="1" stop-color="#f7fbff"/></linearGradient>
+    <g id="wires" stroke-width="1.1" stroke="#709fed">
+      <path d="M131 77 69 46H42L12 31M144 74 84 44V25L73 19M108 76 56 50 8 74M117 78 68 54M89 82 57 66H38M84 87 58 74H47L15 90M69 88 42 88 10 104"/>
+      <path d="M162 71V46L129 29V11M152 59V47L103 22M180 71V49L164 41" opacity=".6"/>
+      <g fill="#fff"><circle r="2.8" cx="73" cy="19"/><circle r="2.8" cx="38" cy="66"/><circle r="2.8" cx="68" cy="54"/><circle r="2.8" cx="15" cy="90"/><circle r="2.8" cx="103" cy="22"/></g>
+      <g fill="#1d58bf"><circle r="2" cx="12" cy="31"/><circle r="2" cx="8" cy="74"/><circle r="2" cx="10" cy="104"/></g>
+    </g>
+    <g id="pins" stroke="#356ace" stroke-width="2.3"><path d="M-45 66h-10m10 8h-10m10 8h-10m10 8h-10m10 8h-10m10 8h-10m10 8h-10m10 8h-10m10 8h-10m10 8h-10m10 8h-10m10 8h-10" transform="translate(43 -111)"/></g>
+  </defs>
+  <rect width="300" height="180" fill="#f2f7ff"/>
+  <rect width="300" height="180" fill="url(#dot)" opacity=".72"/>
+  <g opacity=".9"><use href="#wires"/><use href="#wires" transform="rotate(180 150 90)"/><use href="#wires" transform="translate(300) scale(-1 1)"/><use href="#wires" transform="translate(0 180) scale(1 -1)"/></g>
+  <g stroke="#2158b6" stroke-width="1.25">
+    <path fill="#b7d5ff" opacity=".58" stroke="none" d="M150 51 244 98 150 145 56 98Z"/>
+    <path fill="#85aff8" d="M70 85v14l80 40 80-40V85Z"/>
+    <path fill="#507ce4" d="M150 125v14l80-40V85Z"/>
+    <path d="M70 85 150 45 230 85 150 125Z" fill="url(#board)"/>
+    <path d="M81 85 150 50.5 219 85 150 119.5Z" stroke-width=".8"/>
+    <path d="M96 72v15l54 27 54-27V72Z" fill="#447be0"/>
+    <path d="M150 114V99l54-27v15Z" fill="#254ba9"/>
+    <path d="M96 72 150 45 204 72 150 99Z" fill="url(#silicon)"/>
+    <path d="M106 72 150 50 194 72 150 94Z" fill="#346acf"/>
+  </g>
+  <g transform="matrix(.75 .375 -.75 .375 150 95)">
+    <use href="#pins" x="-50"/><use href="#pins" x="-50" transform="rotate(90)"/><use href="#pins" x="-50" transform="rotate(180)"/><use href="#pins" x="-50" transform="rotate(270)"/>
+  </g>
+  <g transform="matrix(.75 .375 -.75 .375 150 72)" stroke="#cbe7ff" stroke-width="1.45" fill="none">
+    <path d="M-26-26h52v52h-52ZM-26-13h52M-26 0h52M-26 13h52M-13-26v52M0-26v52M13-26v52"/>
+    <path d="M-26-26h13v13h-13ZM0-13h13V0H0ZM-13 0H0v13h-13Zm26 13h13v13H13Z" fill="#8cc1fd"/>
+  </g>
+</svg>

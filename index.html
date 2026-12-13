@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yuanzhi Chen · UESTC</title>
+  <meta name="description" content="Yuanzhi Chen, an undergraduate at UESTC working with LINs Lab at Westlake University. Research on self-improving AI agents, GPU kernel optimization, and efficient inference.">
+  <meta name="author" content="Yuanzhi Chen">
+  <link rel="icon" href="assets/yc.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="assets/fonts/newsreader.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/fonts/inter.woff2" type="font/woff2" crossorigin>
+  <script>
+    try {
+      const mode = localStorage.getItem('yc-theme');
+      if (mode === 'dark' || mode === 'light') document.documentElement.dataset.theme = mode;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a href="#about" class="skip">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21.2 13A9.25 9.25 0 1 1 11 2.8 7.45 7.45 0 0 0 21.2 13Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.1"/><path d="M12 1.7v2M12 20.3v2M1.7 12h2M20.3 12h2M4.7 4.7l1.5 1.5M17.8 17.8l1.5 1.5m0-14.6-1.5 1.5M6.2 17.8l-1.5 1.5"/></symbol>
+    <symbol id="email" viewBox="0 0 24 24"><rect x="2.25" y="4.5" width="19.5" height="15" rx="2.2"/><path d="m3.5 6.2 7.4 5.63a1.8 1.8 0 0 0 2.2 0l7.4-5.63"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.1.8-.25.8-.56v-2.17c-3.24.71-3.92-1.37-3.92-1.37-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.7.08-.7 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.75.41-1.27.75-1.56-2.59-.3-5.3-1.29-5.3-5.76 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.49.12-3.09 0 0 .98-.31 3.2 1.2a11 11 0 0 1 5.83 0c2.22-1.51 3.2-1.2 3.2-1.2.64 1.6.24 2.79.12 3.09.75.82 1.2 1.86 1.2 3.13 0 4.48-2.71 5.45-5.31 5.75.42.36.79 1.07.79 2.16v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M13.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5L13.5 2Zm0 0v6.5H20M8 13h8m-8 4h6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 16 16"><path d="M3.5 12.5 12 4m-7 0h7v7"/></symbol>
+    <symbol id="down" viewBox="0 0 16 16"><path d="m3.7 6 4.3 4.3L12.3 6"/></symbol>
+  </svg>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="monogram" href="#about" aria-label="Yuanzhi Chen, home">YC<span>.</span></a>
+      <nav aria-label="On this page">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#research">Research</a>
+        <a href="#education">Education</a>
+        <a href="#honors">Honors</a>
+      </nav>
+      <div class="theme" hidden>
+        <button type="button" id="theme" aria-label="Switch to dark mode">
+          <svg class="icon" aria-hidden="true"><use href="#moon"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="about" aria-labelledby="name">
+      <div class="bio">
+        <h1 id="name">Yuanzhi Chen <span lang="zh-Hans">陈远致</span></h1>
+        <p>I’m an undergraduate studying Communication Engineering at the <a href="https://en.uestc.edu.cn/">University of Electronic Science and Technology of China</a> (UESTC).</p>
+        <p>At <a href="https://lins-lab.github.io/">LINs Lab</a>, Westlake University, I study how <strong>AI agents</strong> can learn from past experiments to optimize <strong>GPU kernels</strong>. I’m also interested in efficient inference and computer vision.</p>
+        <div class="contact" aria-label="Contact and profiles">
+          <a href="mailto:3179571c@student.gla.ac.uk" title="3179571c@student.gla.ac.uk"><svg class="icon" aria-hidden="true"><use href="#email"/></svg>Email</a>
+          <a href="https://github.com/neverlessly"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <a href="assets/Yuanzhi-Chen-CV.pdf" target="_blank" rel="noopener" aria-label="Curriculum vitae (PDF, opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>CV<svg class="icon out" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+      </div>
+      <figure class="illustration" aria-label="Mathematical illustrations">
+        <div class="plot">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span>
+          <img src="assets/trefoil.webp" alt="A blue trefoil knot drawn with fine parallel curves" width="1350" height="1050" fetchpriority="high">
+        </div>
+        <figcaption>
+          <button type="button" hidden aria-label="Previous illustration" class="prev"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <span aria-live="polite" aria-atomic="true">Fig. 01 <i></i> Trefoil knot</span>
+          <button type="button" hidden aria-label="Next illustration" class="next"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="research" class="section" aria-labelledby="research-title">
+      <div class="section-head">
+        <h2 id="research-title">Research &amp; Projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects by topic" hidden>
+          <button type="button" aria-pressed="true" data-filter="all">All</button>
+          <button type="button" aria-pressed="false" data-filter="systems">AI Systems</button>
+          <button type="button" aria-pressed="false" data-filter="vision">Computer Vision</button>
+          <button type="button" aria-pressed="false" data-filter="modeling">Modeling</button>
+        </div>
+        <span class="sr-only" role="status" id="results"></span>
+      </div>
+      <article data-topic="systems">
+        <img class="thumbnail" src="assets/kernels.svg" width="300" height="180" alt="">
+        <div>
+          <h3>Self-improving agents for GPU kernel optimization</h3>
+          <div class="meta">LINs Lab, Westlake University <span>Sep 2026 – Present</span></div>
+          <p>I helped build a knowledge base for GPU kernel optimization. By replaying past experiments, I checked whether agents could retrieve and reuse earlier evaluations.</p>
+          <div class="links">
+            <details>
+              <summary>Research details <svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary>
+              <p>I integrated the RHO method into our framework and tested how agents generate candidate kernels, run them, and evaluate the results. I also reproduced other agent frameworks and built a leaderboard to compare their performance across experiments.</p>
+            </details>
+            <a href="https://lins-lab.github.io/">Lab website <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article data-topic="systems">
+        <img class="thumbnail" src="assets/cache.svg" width="300" height="180" alt="" loading="lazy">
+        <div>
+          <h3>CacheRollout: KV caching for Transformer inference</h3>
+          <div class="meta">Independent project <span>Sep 2026</span></div>
+          <p>I added a key–value cache to a small Transformer and compared it with recomputing the full prefix. Caching sped up decoding on the CPU but made little difference on the GPU.</p>
+          <div class="links">
+            <details>
+              <summary>Results <svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary>
+              <p>With a batch of four and a 256-token prefix, median decode time for 64 steps fell from 490.9 to 83.5 ms on the CPU. On an RTX 4070 Laptop GPU, it went from 176.6 to 176.5 ms. The cached and uncached models predicted identical sequences in an 8 × 8 grid world.</p>
+            </details>
+            <a href="https://github.com/neverlessly/CacheRollout">Code <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+            <a href="https://github.com/neverlessly/CacheRollout/blob/main/report.md" hreflang="zh">Report (Chinese) <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article data-topic="modeling">
+        <img class="thumbnail" src="assets/diffusion.svg" width="300" height="180" alt="" loading="lazy">
+        <div>
+          <h3>Heat and moisture transfer in drying herbs</h3>
+          <div class="meta">China Undergraduate Mathematical Contest in Modeling <span>2026</span></div>
+          <p>How does shrinkage affect drying time? Our team modeled heat and moisture transport in a cylindrical sample and compared predictions with and without a changing radius.</p>
+          <div class="links">
+            <details>
+              <summary>Model &amp; results <svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary>
+              <p>We used a finite-volume method to solve the coupled equations. We defined the end of drying as the moment when moisture content fell below 0.15 kg/kg on a dry basis throughout the sample. Accounting for shrinkage reduced the predicted drying time from 57.47 to 51.09 hours.</p>
+            </details>
+          </div>
+        </div>
+      </article>
+      <article data-topic="vision">
+        <img class="thumbnail" src="assets/aerial.svg" width="300" height="180" alt="" loading="lazy">
+        <div>
+          <h3>Small-object detection in aerial images</h3>
+          <div class="meta">Undergraduate research, UESTC <span>2025 – 2026</span></div>
+          <p>I trained and evaluated object detectors on VisDrone, focusing on the errors they made when objects appeared small or close together in drone imagery.</p>
+          <div class="links">
+            <details>
+              <summary>Project details <svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary>
+              <p>I set up a Linux training environment with GPU support, prepared the images, and ran experiments with ResNet-18 and YOLO. I tracked the training loss and inspected predictions to understand where the models missed objects.</p>
+            </details>
+            <a href="https://github.com/VisDrone/VisDrone-Dataset">Dataset <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article data-topic="vision">
+        <img class="thumbnail" src="assets/music.svg" width="300" height="180" alt="" loading="lazy">
+        <div>
+          <h3>From numbered music notation to a guitar fretboard</h3>
+          <div class="meta">Project lead, UESTC <span>2025 – 2026</span></div>
+          <p>I led a student team building a tool for beginning guitarists. It detects numbered notes in a photo of sheet music and shows where to play them on the fretboard.</p>
+          <div class="links">
+            <details>
+              <summary>Project details <svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary>
+              <p>We collected and labeled several hundred images, split them into training and validation sets, and trained a YOLO detector. I experimented with rotation and noise to make better use of our limited data.</p>
+            </details>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="education" class="section record" aria-labelledby="edu-title">
+      <h2 id="edu-title">Education</h2>
+      <dl>
+        <div>
+          <dt>University of Electronic Science and Technology of China</dt>
+          <dd>Communication Engineering, undergraduate <span>GPA: 3.94 / 4.00</span></dd>
+          <dd class="date">2025 – Present</dd>
+        </div>
+        <div>
+          <dt>Harvard University</dt>
+          <dd>Short-term exchange program in artificial intelligence</dd>
+          <dd class="date">Feb 2025</dd>
+        </div>
+      </dl>
+    </section>
+    <section id="honors" class="section record" aria-labelledby="honors-title">
+      <h2 id="honors-title">Honors</h2>
+      <dl>
+        <div>
+          <dt>China Undergraduate Mathematical Contest in Modeling</dt>
+          <dd>Second Prize, Hainan Division</dd>
+          <dd class="date">2026</dd>
+        </div>
+        <div>
+          <dt>17th Lanqiao Cup Programming Competition</dt>
+          <dd>First Prize, Sichuan Division <span>C/C++, University Group A</span></dd>
+          <dd class="date">2026</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Yuanzhi Chen</span>
+    <a href="mailto:3179571c@student.gla.ac.uk">3179571c@student.gla.ac.uk</a>
+    <a class="top" href="#about">Back to top <svg aria-hidden="true" class="icon"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>

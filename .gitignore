@@ -1,0 +1,10 @@
+# Keep source documents and local credentials out of Pages.
+*.pdf
+!assets/Yuanzhi-Chen-CV.pdf
+*.doc
+*.docx
+.env*
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
