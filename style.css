@@ -191,13 +191,14 @@ footer address {display:flex; flex-wrap:wrap; gap:6px 24px; font-style:normal}
   footer address {order:1; width:100%; gap:6px}
 }
 @media (max-width:570px) {
-  nav {gap:3.4vw; font-size:clamp(.72rem,3.15vw,.86rem)}
+  .bar {width:92%}
+  nav {gap:2.65vw; font-size:clamp(.73rem,3.15vw,.86rem)}
   .theme {border:0; margin-left:2vw; padding:0}
   .theme button {width:33px}
   .theme .icon {width:18px}
   .monogram {font-size:clamp(1.45rem,6.5vw,1.85rem)}
   .illustration {width:min(95%,305px)}
-  .filters {justify-content:space-between; gap:4px; font-size:clamp(.73rem,3.4vw,.88rem)}
+  .filters {gap:6vw; font-size:clamp(.8rem,3.5vw,.88rem)}
   h2 {font-size:2rem}
   article {display:block}
   .thumbnail {display:block; margin:0 0 18px; width:100%; height:auto; max-height:240px; object-fit:cover}
@@ -207,8 +208,8 @@ footer address {display:flex; flex-wrap:wrap; gap:6px 24px; font-style:normal}
 }
 @media (max-width:370px) {
   :root {--spacing:4.5vw}
-  .monogram {font-size:1.35rem}
-  nav {gap:2.65vw}
+  .monogram {display:none}
+  nav {flex:1; justify-content:space-between; gap:4px}
   .contact {font-size:.8rem; --gap:18px}
   .contact a,.emails {gap:4px}
   .contact .out {display:none}

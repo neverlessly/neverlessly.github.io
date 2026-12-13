@@ -36,6 +36,7 @@
       <nav aria-label="On this page">
         <a href="#about" aria-current="location">About</a>
         <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
         <a href="#education">Education</a>
         <a href="#honors">Honors</a>
       </nav>
@@ -77,16 +78,9 @@
 
     <section id="research" class="section" aria-labelledby="research-title">
       <div class="section-head">
-        <h2 id="research-title">Research &amp; Projects</h2>
-        <div class="filters" role="group" aria-label="Filter projects by topic" hidden>
-          <button type="button" aria-pressed="true" data-filter="all">All</button>
-          <button type="button" aria-pressed="false" data-filter="systems">AI Systems</button>
-          <button type="button" aria-pressed="false" data-filter="vision">Computer Vision</button>
-          <button type="button" aria-pressed="false" data-filter="modeling">Modeling</button>
-        </div>
-        <span class="sr-only" role="status" id="results"></span>
+        <h2 id="research-title">Research</h2>
       </div>
-      <article data-topic="systems">
+      <article>
         <img class="thumbnail" src="assets/kernels.svg" width="300" height="180" alt="">
         <div>
           <h3>Self-improving agents for GPU kernel optimization</h3>
@@ -101,22 +95,18 @@
           </div>
         </div>
       </article>
-      <article data-topic="systems">
-        <img class="thumbnail" src="assets/cache.svg" width="300" height="180" alt="" loading="lazy">
-        <div>
-          <h3>CacheRollout: KV caching for Transformer inference</h3>
-          <div class="meta">Independent project <span>Sep 2026</span></div>
-          <p>I added a key–value cache to a small Transformer and compared it with recomputing the full prefix. Caching sped up decoding on the CPU but made little difference on the GPU.</p>
-          <div class="links">
-            <details>
-              <summary>Results <svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary>
-              <p>With a batch of four and a 256-token prefix, median decode time for 64 steps fell from 490.9 to 83.5 ms on the CPU. On an RTX 4070 Laptop GPU, it went from 176.6 to 176.5 ms. The cached and uncached models predicted identical sequences in an 8 × 8 grid world.</p>
-            </details>
-            <a href="https://github.com/neverlessly/CacheRollout">Code <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-            <a href="https://github.com/neverlessly/CacheRollout/blob/main/report.md" hreflang="zh">Report (Chinese) <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-          </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">Projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects by topic" hidden>
+          <button type="button" aria-pressed="true" data-filter="all">All</button>
+          <button type="button" aria-pressed="false" data-filter="vision">Computer Vision</button>
+          <button type="button" aria-pressed="false" data-filter="modeling">Modeling</button>
         </div>
-      </article>
+        <span class="sr-only" role="status" id="results"></span>
+      </div>
       <article data-topic="modeling">
         <img class="thumbnail" src="assets/diffusion.svg" width="300" height="180" alt="" loading="lazy">
         <div>

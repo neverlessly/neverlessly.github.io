@@ -35,7 +35,7 @@ document.querySelectorAll('figcaption button').forEach(button => {
 });
 
 const filters = document.querySelector('.filters');
-const projects = [...document.querySelectorAll('article[data-topic]')];
+const projects = [...document.querySelectorAll('#projects article[data-topic]')];
 filters.hidden = false;
 filters.addEventListener('click', event => {
   const selected = event.target.closest('button');
@@ -53,9 +53,13 @@ const items = [...document.querySelectorAll('nav a')];
 const sections = items.map(item => document.querySelector(item.hash));
 function updateNav() {
   const atEnd = window.innerHeight + scrollY >= page.scrollHeight - 2;
-  let current = sections.findLastIndex(section => section.getBoundingClientRect().top <= window.innerHeight * .35);
-  // Both of the short final sections may be visible at once.
-  if (atEnd) current = location.hash === '#education' ? 2 : 3;
+  const threshold = Math.min(180, window.innerHeight * .35);
+  let current = sections.findLastIndex(section => section.getBoundingClientRect().top <= threshold);
+  // A short section near the bottom may not scroll all the way to the header.
+  if (atEnd) {
+    const target = items.findIndex(item => item.hash === location.hash);
+    current = target >= 0 && sections[target].getBoundingClientRect().top >= 0 ? target : items.length - 1;
+  }
   items.forEach((item, i) => {
     if (i === Math.max(0, current)) item.setAttribute('aria-current', 'location');
     else item.removeAttribute('aria-current');
