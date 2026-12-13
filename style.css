@@ -76,8 +76,11 @@ nav a[aria-current]::after,.filters [aria-pressed=true]::after {transform:scaleX
 .bio p a:hover,.links a:hover,summary:hover {text-decoration:underline; text-underline-offset:.21em; text-decoration-thickness:1px}
 .contact {display:flex; align-items:center; margin-top:25px; color:var(--ink); font-size:1rem; font-weight:550}
 .contact a {display:inline-flex; align-items:center; gap:9px; min-height:40px; position:relative}
-.contact a+a {margin-left:45px}
-.contact a+a::before {content:''; width:1px; height:16px; background:var(--line); position:absolute; left:-23px}
+.emails {display:inline-flex; align-items:center; gap:8px}
+.emails span {color:var(--cross); font-weight:400}
+.contact {--gap:42px}
+.contact > a {margin-left:var(--gap)}
+.contact > a::before {content:''; width:1px; height:16px; background:var(--line); position:absolute; left:calc(var(--gap) / -2)}
 .contact .icon {height:21px; width:21px}
 .contact .out {height:14px; width:14px; margin:-2px 0 0 -5px; color:var(--muted)}
 .illustration {min-width:0; width:100%; justify-self:end; max-width:464px; isolation:isolate}
@@ -129,6 +132,7 @@ dt {font-size:1.095rem; font-weight:600; letter-spacing:-.02em; line-height:1.5}
 dd {margin-top:5px; grid-column:1}
 .date {grid-column:2; grid-row:1; margin:1px 0 0; font-variant-numeric:tabular-nums; white-space:nowrap}
 footer {padding:28px 0 34px; border-top:1px solid var(--line); color:var(--muted); display:flex; align-items:center; font-size:.88rem; gap:28px}
+footer address {display:flex; flex-wrap:wrap; gap:6px 24px; font-style:normal}
 .top {margin-left:auto; display:inline-flex; align-items:center; gap:8px}
 .top svg {transform:rotate(-90deg); width:16px}
 
@@ -136,7 +140,8 @@ footer {padding:28px 0 34px; border-top:1px solid var(--line); color:var(--muted
   #about {gap:4%; padding-block:52px}
   .bio {padding-bottom:0}
   .bio p,.bio p:first-of-type {margin-top:14px}
-  .contact {margin-top:19px}
+  .contact {margin-top:19px; --gap:29px}
+  footer address {flex-direction:column; gap:2px}
   h1 {font-size:6.45vw}
   .section {padding-top:42px}
   .section-head {margin-bottom:26px}
@@ -152,9 +157,9 @@ footer {padding:28px 0 34px; border-top:1px solid var(--line); color:var(--muted
   .section-head {align-items:baseline}
   .record {display:block}
   .record h2 {margin-bottom:24px}
-  .contact {font-size:.92rem}
-  .contact a+a {margin-left:34px}
-  .contact a+a::before {left:-17px}
+  .contact {font-size:.875rem; --gap:24px}
+  .contact a,.emails {gap:6px}
+  .contact .icon:not(.out) {width:18px; height:18px}
   .meta,dd {font-size:.89rem}
   .section {padding-top:36px}
   article {font-size:.95rem}
@@ -183,7 +188,7 @@ footer {padding:28px 0 34px; border-top:1px solid var(--line); color:var(--muted
   dt {font-size:1.03rem}
   dl>div+div {margin-top:21px}
   footer {flex-wrap:wrap; gap:6px 14px; font-size:.8rem; padding:24px 0 30px}
-  footer a:not(.top) {order:1; width:100%}
+  footer address {order:1; width:100%; gap:6px}
 }
 @media (max-width:570px) {
   nav {gap:3.4vw; font-size:clamp(.72rem,3.15vw,.86rem)}
@@ -204,9 +209,9 @@ footer {padding:28px 0 34px; border-top:1px solid var(--line); color:var(--muted
   :root {--spacing:4.5vw}
   .monogram {font-size:1.35rem}
   nav {gap:2.65vw}
-  .contact a+a {margin-left:27px}
-  .contact a+a::before {left:-14px}
-  .contact a {gap:6px}
+  .contact {font-size:.8rem; --gap:18px}
+  .contact a,.emails {gap:4px}
+  .contact .out {display:none}
   .bio {font-size:.95rem}
 }
 @media (prefers-reduced-motion:no-preference) {
